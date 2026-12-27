@@ -1,0 +1,15 @@
+# Folder konfigurasi AI Agent
+.commandcode/
+
+# File build & cache Flutter
+kopikoffa/build/
+kopikoffa/.dart_tool/
+kopikoffa/.flutter-plugins
+kopikoffa/.flutter-plugins-dependencies
+kopikoffa/.pub-cache/
+kopikoffa/.pub/
+
+# File sistem & IDE
+.DS_Store
+Thumbs.db
+.vscode/
